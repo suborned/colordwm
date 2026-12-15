@@ -136,6 +136,8 @@
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="smile.ico" />
+    <Resource Include="Assets\Fonts\Monocraft.ttf" />
+    <None Include="Assets\Fonts\Monocraft-OFL.txt" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
